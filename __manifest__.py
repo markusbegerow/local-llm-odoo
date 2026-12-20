@@ -35,7 +35,7 @@
     """,
     'author': 'Markus Begerow',
     'website': 'https://github.com/markusbegerow/local-llm-odoo',
-    'license': 'LGPL-3',
+    'license': 'Other OSI approved licence',  # MIT
     'depends': [
         'base',
         'web',
